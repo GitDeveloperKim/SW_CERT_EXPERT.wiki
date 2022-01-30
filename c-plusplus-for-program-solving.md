@@ -1,5 +1,5 @@
 
-### ios_base::sync_with_stdio(false); cout.tie(NULL); cin.tie(NULL); 구문 추가  
+### ios_base::sync_with_stdio(false); cout.tie(NULL); cin.tie(NULL); 사용하는 이유    
 [참고](https://jaimemin.tistory.com/1521)
 
 ### pair 
