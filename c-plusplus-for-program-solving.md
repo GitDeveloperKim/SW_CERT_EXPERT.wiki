@@ -15,3 +15,7 @@
 
 ### #include < algorithm > 정리
 [참고](https://9327144.tistory.com/entry/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EC%9D%84-%EC%9C%84%ED%95%9C-C-STL-Alogrithm)  
+
+### memset 사용법  
+- memset(초기화할 포인터 주소, 초깃값, sizeof(초기화할 배열));  
+- memset(isVisited, false, sizeof(isVisited));  
