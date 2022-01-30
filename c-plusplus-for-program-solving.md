@@ -18,4 +18,5 @@
 
 ### memset 사용법  
 - memset(초기화할 포인터 주소, 초깃값, sizeof(초기화할 배열));  
+- memset(arr, 0, sizeof(arr));  
 - memset(isVisited, false, sizeof(isVisited));  
