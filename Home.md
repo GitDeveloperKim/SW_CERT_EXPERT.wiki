@@ -4,4 +4,5 @@ compiler : c++
 
 [vector&auto](https://modoocode.com/223)  
 [string&split](https://blog.naver.com/junsangyu3/222328318402)  
-[stringtoint](https://psychoria.tistory.com/709)
+[stringtoint](https://psychoria.tistory.com/709)  
+[6031 반환값이 무시되었습니다](https://pang2h.tistory.com/180)  
