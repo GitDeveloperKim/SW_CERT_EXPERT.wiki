@@ -9,7 +9,8 @@
 ### sort 방법
 [링크](https://blog.naver.com/sr4/222402045140)  
   
-<pre><code>vector<pair<int, int>> line; // 선언
+<pre><code>// 선언
+vector< pair< int, int > > line; 
 
 for (int i = 0; i < N; i++) {
     int from, to;
