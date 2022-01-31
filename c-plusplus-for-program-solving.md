@@ -9,15 +9,21 @@
 ### sort 방법
 [링크](https://blog.naver.com/sr4/222402045140)  
   
-<pre><code>vector<pair<int, int>> line; 
-vector<pair<int, int>> lis;
+<pre><code>vector<pair<int, int>> line; // 선언
 
 for (int i = 0; i < N; i++) {
     int from, to;
     scanf("%d %d", &from, &to);
-    line.push_back(make_pair(from, to));
+    line.push_back(make_pair(from, to)); // 입력 make_pair(type, type)
 }
-sort(line.begin(), line.end()); </code></pre>
+
+// 부분 sort
+sort(line.begin(), line.end());
+
+// 출력
+for (auto p : line) {
+    cout << p.first << " " << p.second << endl;
+} </code></pre>
 
 ### 우선순위 큐(힙)
 <pre><code>priority_queue<pair<int, int>> pq;
