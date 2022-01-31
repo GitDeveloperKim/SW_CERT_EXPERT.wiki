@@ -25,7 +25,22 @@ sort(line.begin(), line.end());
 for (auto p : line) {
     cout << p.first << " " << p.second << endl;
 } </code></pre>
+  
+- make_pair 없애고 emplace_back 으로 집어넣기 
+<pre><code>// 선언
+vector<pair<int, int>> line; 
+int dp[102] = { 0, };
+int answer = 0;
 
+scanf("%d", &N);
+
+line.emplace_back(0, 0);
+for (int i = 0; i < N; i++) {
+    int from = 0, to = 0;
+    scanf("%d %d", &from, &to);
+    line.emplace_back(from, to);
+}
+</code></pre>
 ### 우선순위 큐(힙)
 <pre><code>priority_queue<pair<int, int>> pq;
 </code></pre>
