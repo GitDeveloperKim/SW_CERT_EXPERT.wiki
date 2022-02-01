@@ -17,7 +17,7 @@ for(int i = 0; i < sizeY; ++i) {
     delete [] arr[i];
 }
 delete [] arr;
-
+</code></pre>
 [출처](https://danny-factory.tistory.com/152)
 
 ### 문자열 포인터 
