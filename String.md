@@ -1,3 +1,7 @@
+### 보이어 무어
+- bad character shift
+- good character shift
+
 ### trie 
 - 알파벳 그대로 저장이 아닌 인덱스 숫자를 저장  
 - [reference](https://blog.naver.com/cocokelly1229/222059739350)
