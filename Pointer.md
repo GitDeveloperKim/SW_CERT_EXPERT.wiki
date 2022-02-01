@@ -34,7 +34,10 @@ int *p = (int*)malloc(sizeof(int) * 10) // 4바이트 메모리 10개 할당
 
 ### calloc
 
-### memset 초기화 
+### memset 
+- memset(초기화할 포인터 주소, 초깃값, sizeof(초기화할 배열));  
+- memset(arr, 0, sizeof(arr));  
+- memset(isVisited, false, sizeof(isVisited));  
 <pre><code>//memset사용법
 memset(arr, 0, sizeof(int)*(N+2));
 </code></pre>
