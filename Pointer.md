@@ -11,3 +11,9 @@
 ### calloc
 
 ### delete 
+<pre><code>//배열 제거
+delete[] arr;
+</code></pre>
+
+### 참고
+[referece](https://blog.naver.com/c9437236/222454321760)
