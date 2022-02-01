@@ -40,6 +40,7 @@ int *p = (int*)malloc(sizeof(int) * 10) // 4바이트 메모리 10개 할당
 - memset(isVisited, false, sizeof(isVisited)); // 배열  
 <pre><code>//memset사용법
 memset(arr, 0, sizeof(int)*(N+2)); // 동적할당으로 배열을 만든경우 사이즈를 알수 없으므로 이렇게 만든다
+free(arr);
 </code></pre>
 
 ### delete 
