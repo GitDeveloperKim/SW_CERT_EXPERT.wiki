@@ -1,6 +1,7 @@
 ### 보이어 무어
 - bad character shift
 - good character shift
+- [개념](https://chanhuiseok.github.io/posts/algo-15/)
 
 ### trie 
 - 알파벳 그대로 저장이 아닌 인덱스 숫자를 저장  
