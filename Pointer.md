@@ -3,6 +3,22 @@
 ### 포인터 배열 
 
 ### 포인터 2차원 배열  
+<pre><code>#include <string.h>   // memset 함수 사용을 위해 include
+ 
+/* 메모리 할당 */ 
+int **arr = new int*[sizeY];
+for(int i = 0; i < sizeY; ++i) {
+    arr[i] = new int[sizeX];
+    memset(arr[i], 0, sizeof(int)*sizeX);   // 메모리 공간을 0으로 초기화
+}
+ 
+/* 메모리 해제 */
+for(int i = 0; i < sizeY; ++i) {
+    delete [] arr[i];
+}
+delete [] arr;
+
+[출처](https://danny-factory.tistory.com/152)
 
 ### 문자열 포인터 
 
